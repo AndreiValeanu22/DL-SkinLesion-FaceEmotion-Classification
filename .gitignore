@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modele si date mari
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+models/
+data/
+candid_camera/
+
+# Submisii intermediare
+submissions/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

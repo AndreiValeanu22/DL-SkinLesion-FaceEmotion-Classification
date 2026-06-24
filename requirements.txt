@@ -1,0 +1,20 @@
+# Tema 2 IA - Valeanu Andrei (331CB)
+# Stack PyTorch (conform cerintei din enuntul temei)
+
+torch>=2.0
+torchvision>=0.15
+
+# Manipulare date si vizualizari
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+Pillow>=10.0
+
+# Metrici si utilitare ML
+scikit-learn>=1.3
+scipy>=1.11
+tqdm>=4.66
+
+# Jupyter pentru notebook
+jupyter>=1.0
+ipykernel>=6.0
